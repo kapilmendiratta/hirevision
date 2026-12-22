@@ -1,0 +1,24 @@
+{
+  "name": "hirevision",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "next dev",
+    "build": "node scripts/migrate.mjs && next build",
+    "start": "next start",
+    "migrate": "node scripts/migrate.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@fontsource/anek-latin": "^5.3.1",
+    "mammoth": "^1.13.1",
+    "next": "^16.5.3",
+    "postgres": "^4.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "read-excel-file": "^9.3.32",
+    "unpdf": "^3.1.0"
+  }
+}
